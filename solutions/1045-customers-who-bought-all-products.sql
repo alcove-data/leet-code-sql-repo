@@ -13,14 +13,6 @@ Table: Customer
 | product_key | int     |
 +-------------+---------+
 
-Table: Customer
-+-------------+---------+
-| Column Name | Type    |
-+-------------+---------+
-| customer_id | int     |
-| product_key | int     |
-+-------------+---------+
-
 
 Input: 
   Customer:
